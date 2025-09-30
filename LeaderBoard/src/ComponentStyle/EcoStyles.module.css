@@ -1,0 +1,45 @@
+.leaf {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: url("https://img.icons8.com/color/48/leaf.png") no-repeat center/contain;
+  animation: float 10s infinite ease-in-out;
+  opacity: 0.8;
+}
+
+.leaf:nth-child(1) {
+  top: 20%;
+  left: 10%;
+  animation-duration: 8s;
+}
+
+.leaf:nth-child(2) {
+  top: 50%;
+  left: 70%;
+  animation-duration: 12s;
+}
+
+.leaf:nth-child(3) {
+  top: 80%;
+  left: 30%;
+  animation-duration: 15s;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-40px) rotate(30deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(-30deg);
+  }
+}
+
+
+.testBox {
+  background: red !important;
+  width: 100px;
+  height: 100px;
+}
